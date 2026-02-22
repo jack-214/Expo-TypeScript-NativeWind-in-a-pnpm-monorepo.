@@ -1,0 +1,14 @@
+{
+  "name": "music-app-repo",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@10.29.1",
+  "scripts": {
+    "dev": "pnpm --parallel --filter frontend --filter backend dev",
+    "dev:frontend": "pnpm --filter frontend dev",
+    "dev:backend": "pnpm --filter backend dev",
+    "ios": "pnpm --filter frontend ios",
+    "android": "pnpm --filter frontend android",
+    "build": "pnpm --filter backend build"
+  }
+}
